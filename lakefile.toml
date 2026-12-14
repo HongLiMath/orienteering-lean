@@ -1,0 +1,6 @@
+name = "orienteering"
+version = "0.1.0"
+defaultTargets = ["Orienteering"]
+
+[[lean_lib]]
+name = "Orienteering"
