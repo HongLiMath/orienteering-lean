@@ -4,7 +4,7 @@
 School of Mathematics and Statistics, Yunnan University  
 [honglimath@126.com](mailto:honglimath@126.com)
 
-This repository contains a Lean 4 formalization of the main result of my manuscript *A 2-approximation for orienteering*. Some details of the construction and proof differ from the manuscript. Lean verifies the theorem as stated in the source files.
+This repository contains the Lean 4 formalization of Theorem 1 in [*A 2-approximation for orienteering*](https://hexagonmath.org/2612.02129v1) (Hexagon 2612.02129v1).
 
 ## Main result
 
@@ -29,6 +29,8 @@ lake env lean -t0 review/MainClaim.lean
 
 [MainClaim.lean](review/MainClaim.lean) checks the theorem statement and prints its axiom dependencies. For an additional kernel check, run `lake env lean -t0 -j1 -s65536 --run review/Replay.lean`.
 
-## AI use
+## AI assistance and provenance
 
-GPT Astra (OpenAI) developed most of the mathematical proof. I also used ChatGPT (OpenAI) and Claude (Anthropic) to help develop the arguments and prepare the manuscript. I understand the broad framework and believe the approach is sound, but I have not checked the details of the proof. Codex (OpenAI) carried out the Lean formalization.
+> GPT Astra (OpenAI) discovered the main proof ideas underlying the results. We also used ChatGPT (OpenAI) and Claude (Anthropic) to help develop the arguments and prepare the manuscript. We have reviewed the broad outline of the proof. The strategy appears sound to us, but we have not verified the details ourselves.
+>
+> The main result (Theorem 1) has been formally verified in Lean 4. Codex (OpenAI) carried out the formalization, which uses an explicit binary cost model for the running time bound. Some details of the construction and proof differ from those given here. The Lean source is available at [github.com/HongLiMath/orienteering-lean](https://github.com/HongLiMath/orienteering-lean/tree/3970abc87f9e6aa4ae47a402e7885b2fd7832e97).
