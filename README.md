@@ -18,6 +18,14 @@ The endpoints may coincide. Each visited vertex earns its reward once.
 
 [`Orienteering.binary_two_approximation`](Orienteering/BinaryApproximation.lean) proves both guarantees for the same walk. It also gives a uniform polynomial bound in the [input length](Orienteering/BitsInputLength.lean) on the explicit work counter of the [binary algorithm](Orienteering/BinaryFullSolve.lean). The counter measures binary arithmetic and data structure operations, starting from a binary input table.
 
+## Beyond a factor of two
+
+In [*A 1.94281-Approximation for $k$-MST*](https://arxiv.org/abs/2612.22839), Gholami et al. obtain a Lagrangian-multiplier-preserving (LMP) guarantee strictly below 2 for rooted prize-collecting Steiner tree. Their progress on a long-standing barrier for primal-dual methods makes it natural to ask whether one can also break the factor of 2 for undirected orienteering. A key challenge is to turn savings in tree cost into savings in the excess length of a walk between prescribed endpoints.
+
+## Directed orienteering
+
+For a Lean 4 formalization of the feasibility and approximation guarantees of a constant-factor algorithm for the directed case, see [Directed orienteering in Lean 4](https://github.com/HongLiMath/directed-orienteering-lean).
+
 ## Verification
 
 With Lean 4.24.0 and its standard library, run the following commands from the repository root.
